@@ -1,0 +1,20 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.bak
+*~
+
+# Archivos grandes (evitar subir archivos muy pesados)
+*.zip
+*.rar
+*.7z
+
+# Archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+node_modules
