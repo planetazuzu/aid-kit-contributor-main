@@ -1,0 +1,60 @@
+titulo: RCP Básica en Adulto
+categoria: protocolos
+rol: TES / SVB
+version: 1.0
+
+bloques:
+
+  - tipo: info
+    contenido: >
+      Protocolo aplicable a paciente adulto (>8 años o desarrollo puberal completo)
+      en parada cardiorrespiratoria (PCR) fuera del ámbito hospitalario.
+
+  - tipo: checklist
+    titulo: Comprobación inicial de seguridad y consciencia
+    items:
+      - Verificar seguridad de la escena antes de aproximarse.
+      - Comprobar respuesta: estimular y preguntar en voz alta "¿Estás bien?".
+      - Si no responde, pedir ayuda (activar 112) y solicitar DEA si está disponible.
+      - Abrir vía aérea mediante maniobra frente-mentón.
+      - Comprobar respiración durante máximo 10 segundos (ver, oír, sentir).
+
+  - tipo: decision
+    pregunta: ¿El paciente respira con normalidad?
+    opciones:
+      - condicion: "Sí, respira con normalidad"
+        accion: Colocar en posición lateral de seguridad (PLS) y reevaluar de forma continua hasta llegada de recursos avanzados.
+      - condicion: "No respira o respiración agónica (gasping)"
+        accion: Iniciar RCP inmediatamente, comenzando por compresiones torácicas.
+
+  - tipo: tecnica
+    titulo: Compresiones torácicas
+    pasos:
+      - Colocar talón de la mano en el centro del tórax (mitad inferior del esternón).
+      - Entrelazar la otra mano y mantener los brazos extendidos y perpendiculares al tórax.
+      - Comprimir con una profundidad de 5-6 cm, permitiendo la reexpansión completa entre compresiones.
+      - Mantener una frecuencia de 100-120 compresiones por minuto.
+      - Realizar ciclos de 30 compresiones por 2 ventilaciones, si el reanimador está entrenado y dispuesto a ventilar.
+
+  - tipo: info
+    contenido: >
+      Si el reanimador no está entrenado o no desea realizar ventilaciones,
+      se recomienda RCP con compresiones torácicas continuas ("hands-only"),
+      sin interrupciones, hasta la llegada de ayuda o la disponibilidad de un DEA.
+
+  - tipo: tecnica
+    titulo: Uso del DEA (Desfibrilador Externo Automático)
+    pasos:
+      - Encender el dispositivo en cuanto esté disponible y seguir instrucciones de voz.
+      - Colocar los parches según el diagrama (uno infraclavicular derecho, otro en línea axilar media izquierda).
+      - Asegurar que nadie toca al paciente durante el análisis del ritmo.
+      - Si se indica descarga, avisar en voz alta "¡Todos fuera!" antes de pulsar el botón.
+      - Reanudar compresiones inmediatamente tras la descarga (o si no está indicada).
+
+  - tipo: checklist
+    titulo: Criterios de finalización
+    items:
+      - El paciente recupera signos de vida (respiración normal, movimiento).
+      - Llega personal sanitario avanzado que asume el mando de la reanimación.
+      - Agotamiento físico del reanimador que impide continuar con calidad.
+      - Indicación médica expresa de finalizar maniobras.
